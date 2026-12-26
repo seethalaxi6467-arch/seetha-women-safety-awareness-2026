@@ -1,0 +1,188 @@
+.emergency-dial-grid {
+  margin-top: 1.75rem;
+}
+
+.emergency-dial-card {
+  display: flex;
+  flex-direction: column;
+  border-top: 4px solid var(--color-emergency-600);
+}
+
+.emergency-dial-card strong {
+  font-family: var(--font-display);
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: var(--color-emergency-600);
+  margin: 0.7rem 0 0.25rem;
+  line-height: 1;
+}
+
+.emergency-dial-card h3 {
+  font-size: 1.1rem;
+  margin-bottom: 0.35rem;
+}
+
+.emergency-dial-card p {
+  font-size: 0.88rem;
+  flex: 1;
+}
+
+.emergency-dial-card__cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-weight: 700;
+  font-size: 0.88rem;
+  color: var(--color-emergency-700);
+}
+
+.toolkit-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.toolkit-card.is-siren-active {
+  animation: strobeAlert 0.65s infinite;
+  border-width: 2px;
+}
+
+.toolkit-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.toolkit-status {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-teal-700);
+  margin: 0.15rem 0 0;
+}
+
+.sos-preview-box {
+  margin-top: 0.35rem;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  padding: 0.9rem 1rem;
+  border-radius: var(--radius-md);
+  background: var(--color-surface-muted);
+  border: 1px dashed var(--color-border-strong);
+}
+
+.sos-preview-box svg {
+  color: var(--color-primary-700);
+  flex-shrink: 0;
+  margin-top: 0.2rem;
+}
+
+.sos-preview-box p {
+  margin: 0;
+  font-size: 0.86rem;
+  color: var(--color-text);
+  word-break: break-word;
+}
+
+.siren-note {
+  margin-top: auto;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.55rem;
+  padding: 0.85rem 1rem;
+  border-radius: var(--radius-md);
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+}
+
+.siren-note svg {
+  flex-shrink: 0;
+  margin-top: 0.15rem;
+}
+
+.protocol-card h3 {
+  margin-top: 0.8rem;
+  font-size: 1.2rem;
+}
+
+.protocol-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  margin-top: 1rem;
+}
+
+.protocol-steps li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.7rem;
+  font-size: 0.92rem;
+  color: var(--color-text-muted);
+}
+
+.protocol-num {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--color-primary-100);
+  color: var(--color-primary-800);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.8rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 0.1rem;
+}
+
+.dispatch-script-card {
+  margin-top: 2.5rem;
+  padding: 2rem;
+  border-radius: var(--radius-xl);
+  background: linear-gradient(135deg, var(--color-primary-950), var(--color-primary-800));
+  color: #ffffff;
+}
+
+.dispatch-script-card h3 {
+  color: #ffffff;
+  font-size: 1.5rem;
+}
+
+.dispatch-script-card p {
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.dispatch-script-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 1.25rem;
+}
+
+.dispatch-step {
+  padding: 1.15rem;
+  border-radius: var(--radius-md);
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.dispatch-step strong {
+  display: block;
+  font-family: var(--font-display);
+  margin-bottom: 0.35rem;
+  color: #fda4af;
+}
+
+.dispatch-step span {
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+@media (max-width: 780px) {
+  .dispatch-script-grid {
+    grid-template-columns: 1fr;
+  }
+}

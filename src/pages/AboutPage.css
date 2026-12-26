@@ -1,0 +1,109 @@
+.about-mission-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 2.5rem;
+  align-items: center;
+}
+
+.about-mission-copy h2 {
+  font-size: clamp(1.85rem, 3.2vw, 2.5rem);
+}
+
+.about-mission-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+  margin-top: 1.5rem;
+}
+
+.about-vision-card {
+  background: linear-gradient(155deg, var(--color-primary-50) 0%, #ffffff 100%);
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-xl);
+  padding: 2rem;
+  box-shadow: var(--shadow-md);
+}
+
+.about-vision-card h3 {
+  font-size: 1.35rem;
+  margin-bottom: 1.1rem;
+}
+
+.about-vision-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.about-vision-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  font-size: 0.95rem;
+  color: var(--color-text-muted);
+}
+
+.about-vision-list svg {
+  color: var(--color-teal-600);
+  flex-shrink: 0;
+  margin-top: 0.22rem;
+}
+
+.myth-card {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.myth-card__block {
+  padding: 1rem 1.1rem;
+  border-radius: var(--radius-md);
+}
+
+.myth-card__block p {
+  margin: 0.35rem 0 0;
+  font-size: 0.94rem;
+}
+
+.myth-card__block--myth {
+  background: var(--color-emergency-50);
+  border: 1px solid #fecaca;
+}
+
+.myth-card__block--myth p {
+  color: #7f1d1d;
+}
+
+.myth-card__block--fact {
+  background: var(--color-teal-50);
+  border: 1px solid #99f6e4;
+}
+
+.myth-card__block--fact p {
+  color: #134e4a;
+}
+
+.myth-label,
+.fact-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.myth-label {
+  color: var(--color-emergency-700);
+}
+
+.fact-label {
+  color: var(--color-teal-700);
+}
+
+@media (max-width: 900px) {
+  .about-mission-grid {
+    grid-template-columns: 1fr;
+  }
+}
